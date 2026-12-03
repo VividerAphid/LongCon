@@ -31,8 +31,12 @@ class artist{
     }
     drawText(x, y, text, font, colour){
         this.ctx.fillStyle = colour;
-        this.ctx.strokeStyle = colour;
+        this.ctx.strokeStyle = "#111";
         this.ctx.font = font;
+        let prevLineWidth = this.ctx.lineWidth;
+        this.ctx.lineWidth = 3;
+        this.ctx.strokeText(text, x, y);
+        this.ctx.lineWidth = prevLineWidth;
         this.ctx.fillText(text, x, y);
     }
     drawTriangle(triangle, triangleScale=1){
