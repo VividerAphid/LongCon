@@ -34,9 +34,12 @@ class artist{
         this.ctx.strokeStyle = "#111";
         this.ctx.font = font;
         let prevLineWidth = this.ctx.lineWidth;
+        let prevLineMode = this.ctx.lineJoin;
+        this.ctx.lineJoin = "round";
         this.ctx.lineWidth = 3;
         this.ctx.strokeText(text, x, y);
         this.ctx.lineWidth = prevLineWidth;
+        this.ctx.lineJoin = prevLineMode;
         this.ctx.fillText(text, x, y);
     }
     drawTriangle(triangle, triangleScale=1){
