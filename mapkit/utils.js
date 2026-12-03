@@ -1,5 +1,5 @@
 var adjectives = ["Acidic", "Allergenic", "Alphabetical", "Amazing", "Anaerobic", "Angry", "Annoyed", "Anonymous", "Baked", "Bald", "Barbaric", "Barking", "Beached", "Bent", "Besettled", "Big-Balled", "Bitchy", "Bleached", "Blind", "Bloated", "Blue", "Bossy", "Brave", "Broken", "Burnt", "Carnivorous", "Caustic", "Cheeky", "Coarse", "Comatose", "Crazy", "Cremated", "Crispy", "Crooked", "Crunched", "Crushed", "Crusty", "Curly", "Cute", "Cylindrical", "Dancing", "Dead", "Deadly", "Decaying", "Deformed", "Destructive", "Disappointed", "Distressed", "Divine", "Dorky", "Drowned", "Drowsy", "Dull", "Eager", "Evaporated", "Evil", "Excited", "Explosive", "Exuberant", "Feeble", "Fizzy", "Flammable", "Flappy", "Floating", "Flooded", "Floury", "Flowery", "Fluffy", "Fluorescent", "Flying", "Folded", "Forked", "Fossilised", "Foul", "Fried", "Fuzzy", "Gassy", "Ghastly", "Giant", "Glowing", "Greasy", "Green", "Greivous", "Hairy", "Hampered", "Happy", "Hellish", "Hideous", "Horrendous", "Hot", "Humid", "Humming", "Hungry", "Ignorant", "Impregnated", "Incendiary", "Indecisive", "Infected", "Intoxicated", "Invisible", "Iridescent", "Jittery", "Jovial", "Juicy", "Kind", "Kinky", "Killable", "Ladelled", "Lame", "Lamenting", "Lavish", "Littering", "Loitering", "Loud", "Lounging", "Lovely", "Lumpy", "Luscious", "Magenta", "Messy", "Moist", "Moldy", "Moly", "Monstrous", "Morbid", "Murderous", "Musical", "Nescient", "Neutral", "Nuclear", "Numerous", "Obese", "Oily", "Orange", "Outlandish", "Petrified", "Pink", "Plump", "Porky", "Positive", "Prograde", "Progressive", "Purple", "Quaint", "Quiet", "Queefing", "Raging", "Recalcitrant", "Red", "Regressive", "Retarded", "Retrograde", "Ripe", "Roasted", "Salty", "Satanic", "Scorched", "Scrambled", "Seared", "Searing", "Sexy", "Silent", "Sinister", "Sleepy", "Slimy", "Slippery", "Sly", "Smug", "Soggy", "Sour", "Spacious", "Special", "Spicy", "Spiky", "Spooned", "Steamy", "Stinky", "Stupendous", "Stupid", "Sweet", "Swift", "Tenacious", "Thicc", "Thick", "Tight", "Toxic", "Tubular", "Undulating", "Unprecedented", "Unpredictable", "Venomous", "Vicious", "Violent", "Violet", "Viscious", "Vomiting", "Vulgar", "Warped", "Whimsical", "Whistling", "Windy", "Wobbly", "Yapping", "Yawning", "Yelling", "Yellow", "Yodelling", "Zapping", "Zipping", "Zooming", ""];
-var nouns = ["Alien", "Ant", "Aphid", "Apple", "Arc", "Arch", "Ardvaark", "Axle", "Bag", "Bagel", "Balloon", "Barrel", "Beast", "Bee", "Beetle", "Bell", "Belly", "Beluga", "Bird", "Bladder", "Blueberry", "Bologna", "Bolt", "Bomb", "Bone", "Bottle", "Boulder", "Bowl", "Box", "Brick", "Broom", "Bucket", "Bullet", "Button", "Caliper", "Can", "Cactus", "Car", "Carnivore", "Chair", "Cherry", "Chickpea", "Cloud", "Coin", "Couch", "Crab", "Cracker", "Cranberry", "Crustacean", "Cucumber", "Cup", "Cupcake", "Decagon", "Demon", "Desert", "Desk", "Dessert", "Diamond", "Dinosaur", "Dipper", "Dodecagon", "Donkey", "Door", "Dress", "Drill", "Easel", "Earlobe", "Eel", "Egg", "Enigma", "Eraser", "Eyeball", "Eyelash", "Eyelid", "Eyesocket", "Fairy", "Feather", "Feline", "Fiddle", "Fiend", "Fish", "Flag", "Flute", "Flounder", "Flower", "Fool", "Foot", "Fork", "Friend", "Fry", "Gavel", "Gill", "Goldfish", "Gravel", "Gravy", "Grease", "Grill", "Gum", "Guppy", "Guts", "Hammer", "Hatchet", "Head", "Hellian", "Hen", "Hexagon", "Hotdog", "Hypochondriac", "Inquisitor", "Insect", "Insomniac", "Key", "Kidney", "Killer", "Knife", "Laser", "Leaf", "Lamb", "LightBulb", "Liver", "Lizard", "Lung", "Megladon", "Moat", "Mountain", "Mower", "Mug", "Mustard", "Nipple", "Noose", "Nose", "Nugget", "Octagon", "Orange", "Ornament", "Oval", "Pan", "Paper", "Parchment", "Pear", "Pencil", "Pentagon", "Pillow", "Plant", "Platypus", "Pocket", "Polyhedron", "Potato", "Radish", "Raven", "Rectangle", "Retina", "Rhombus", "Road", "Rock", "Rug", "Screw", "Shark", "Shirt", "Shoe", "Shovel", "Skeleton", "Skull", "Snake", "Snipe", "Sock", "Socket", "Soda", "Spaceship", "Spade", "Spoon", "Square", "Stone", "Table", "Telephone", "Tick", "Tile", "Toe", "Toenail", "Toilet", "Tomato", "Tongue", "Tooth", "Tramp", "Triangle", "Trowel", "Truck", "UFO", "Umbrella", "Underdog", "Underwear", "Walrus", "Water", "Weasel", "Wench", "Widow", "Window", "Whale", "Whisker", "Wrench", "Wrinkle", "Xylophone", "Zebra", "Zipper"];
+var nouns = ["Alien", "Amphitheatre", "Ant", "Aphid", "Apple", "Arachnid", "Arc", "Arch", "Ardvaark", "Axe", "Axle", "Bag", "Bagel", "Balloon", "Barrel", "Basil", "Beast", "Bee", "Beetle", "Bell", "Belly", "Beluga", "Bird", "Bladder", "Blueberry", "Bologna", "Bolt", "Bomb", "Bone", "Bottle", "Boulder", "Bowl", "Box", "Brick", "Broom", "Bucket", "Bullet", "Button", "Caliper", "Camera", "Can", "Cactus", "Car", "Carnivore", "Chair", "Cherry", "Chickpea", "Cilantro", "Clock", "Cloud", "Coin", "Couch", "Crab", "Cracker", "Cranberry", "Crustacean", "Cucumber", "Cup", "Cupcake", "Daisy", "Decagon", "Demon", "Desert", "Desk", "Dessert", "Diamond", "Dill", "Dinosaur", "Dipper", "Dodecagon", "Donkey", "Door", "Dress", "Drill", "Easel", "Earlobe", "Eel", "Egg", "Enigma", "Eraser", "Eyeball", "Eyelash", "Eyelid", "Eyesocket", "Fairy", "Feather", "Feline", "Fiddle", "Fiend", "Fish", "Flag", "Float", "Flounder", "Flower", "Flute", "Fool", "Foot", "Fork", "Friend", "Fry", "Gavel", "Gill", "Goldfish", "Gravel", "Gravy", "Grease", "Grill", "Gum", "Guppy", "Guts", "Hammer", "Hatchet", "Head", "Hellian", "Hen", "Hexagon", "Hoop", "Hotdog", "Hypochondriac", "Inquisitor", "Insect", "Insomniac", "Key", "Kidney", "Killer", "Knife", "Lamb", "Laser", "Leaf", "Lemon", "Licorice", "LightBulb", "Liver", "Lizard", "Loop", "Lung", "Manifold", "Megladon", "Moat", "Mountain", "Mower", "Mug", "Mustard", "Nipple", "Noose", "Nose", "Nugget", "Octagon", "Orange", "Organ", "Ornament", "Oval", "Pan", "Paper", "Parchment", "Pear", "Pencil", "Pentagon", "Pillow", "Plant", "Platypus", "Pocket", "Polyhedron", "Poppy", "Potato", "Radish", "Raven", "Rectangle", "Retina", "Rhombus", "Road", "Rock", "Rug", "Sage", "Screw", "Shark", "Shirt", "Shoe", "Shovel", "Skeleton", "Skull", "Snake", "Snipe", "Sock", "Socket", "Soda", "Spaceship", "Spade", "Spoon", "Square", "Stone", "Table", "Telephone", "Tick", "Tile", "Toe", "Toenail", "Toilet", "Tomato", "Tongue", "Tooth", "Tramp", "Triangle", "Trowel", "Truck", "Tube", "Tune", "UFO", "Umbrella", "Underdog", "Underwear", "Walrus", "Water", "Weasel", "Wench", "Widow", "Window", "Wipe", "Whale", "Whip", "Whisker", "Wrench", "Wrinkle", "Writer", "Writing", "Xylophone", "Zebra", "Zipper", "Zombie"];
 var premades = ["Godzilla", "Chickenlips", "Hound", "Canal", "Bladder", "Fogbag", "ArsenicSulfide", "VeggieMonster", "BleachSoda", "OohAh", "BrickBurrito", "Yardbird", "Treebranch", "Cowbag", "BloodyEye", "Diablo", "UncircumcisedBook", "GasBag", "FartHammer", "SpellcastingSaltlick", "Whisker", "NosePicker", "PoopSlogga", "PeaKnuckle", "WindyBologna", "BlisteredSealion", "RupturedWenis", "RoastedGuineaPig", "GenbelNublis", "Sh**Drawers", "DrownedFish", "HumiliatedBellpepper", "DeerMouse", "Fleabag", "BoulderHolder", "MeatCarcass", "UrBootieHole", "PwnBag", "BagBag", "BagSack", "Winnifred", "HarvestMoon", "Bonebag", "CreeperPerro", "Prober", "Furbag", "Foghorn", "McProbe", "ThatOneBot", "ScaryTerry", "Maste", "ProbablyBad", "TurtleBob", "CrayCray", "Daishar", "thedudette", "MrsWayTooClose", "BumbleBee", "Zimmittens", "WeLive", "ButterTits", "TylerNubcs", "BunBun", "WagWag", "cOrncOb", "Noobro"];
 
 function removeAtIndex(arr, index){
@@ -78,8 +78,36 @@ function genRandomColor(returnRGBs){
 		return [color, inverse];
 	}
 }
+
+function genRandomColorHex(returnRGBs){
+	let rc = (Math.floor(Math.random()*256)).toString(16);
+    let gc = (Math.floor(Math.random()*256)).toString(16);
+    let bc = (Math.floor(Math.random()*256)).toString(16);
+	rc = (rc.length < 2) ? "0"+rc : rc;
+	gc = (gc.length < 2) ? "0"+gc : gc;
+	bc = (bc.length < 2) ? "0"+bc : bc;
+	let color = "#"+ rc + gc + bc;
+	let inverse = calcInverseColorHex(color);
+	if(returnRGBs){
+		return [color, inverse, [rc, gc, bc]];
+	}
+	else{
+		return [color, inverse];
+	}
+}
+
 function calcInverseColor(r, g, b){
 	return "rgb("+ (255-r) +","+(255-g) +"," +(255-b)+")";
+}
+
+function calcInverseColorHex(hex){
+	let r = (255- parseInt(hex.slice(1,3), 16)).toString(16);
+	let g = (255- parseInt(hex.slice(3,5), 16)).toString(16);
+	let b = (255- parseInt(hex.slice(5), 16)).toString(16);
+	r = (r.length < 2) ? "0"+ r : r;
+	g = (g.length < 2) ? "0"+ g : g;
+	b = (b.length < 2) ? "0"+ b : b;
+	return "#" + r + g + b;
 }
 
 function mapDataParser(old){

@@ -65,39 +65,40 @@ function initFactionListings(){
         count = 1;
     }
     for(let r = 0; r < count; r++){
-        let el = addElement("fac"+r, "div", factionListing, "Faction"+r +" ");
+        let el = addElement("fac"+r, "div", factionListing);
         let colors = factions[r].colors;
         el.style.background = colors[0];
         el.style.color = colors[1];
-        let inpSize = 2;
-        let rgbDiv = addElement("rgbDiv"+r, "div", el);
-        let rDiv = addElement("rDiv"+r, "div", rgbDiv, "R: ");
-        let rInp = addElement("rInp"+r, "input", rDiv);
-        rInp.value = colors[2][0];
-        rInp.onchange = function(){validateElementMinMax(rInp); colors[2][0] = rInp.value; updateFactionColor(r, colors); initFactionListings();};
-        rInp.size = inpSize;
-        rInp.min = 0;
-        rInp.max = 255;
-        let gDiv = addElement("gDiv"+r, "div", rgbDiv, "G: ");
-        let gInp = addElement("gInp"+r, "input", gDiv);
-        gInp.value = colors[2][1];
-        gInp.onchange = function(){validateElementMinMax(gInp); colors[2][1] = gInp.value; updateFactionColor(r, colors); initFactionListings();};
-        gInp.size = inpSize;
-        gInp.min = 0;
-        gInp.max = 255;
-        let bDiv = addElement("bDiv"+r, "div", rgbDiv, "B: ");
-        let bInp = addElement("bInp"+r, "input", bDiv);
-        bInp.value = colors[2][2];
-        bInp.onchange = function(){validateElementMinMax(bInp); colors[2][2] = bInp.value; updateFactionColor(r, colors); initFactionListings();};
-        bInp.size = inpSize;
-        bInp.min = 0;
-        bInp.max = 255;
+        el.className = "faction-bar";
+        el.style.border = "3px solid "+colors[1];
 
-        rDiv.className = "factionRGBEntry";
-        gDiv.className = "factionRGBEntry";
-        bDiv.className = "factionRGBEntry";
-        rgbDiv.style.display = "inline";
+        let nameButton = addElement("nameButton"+r, "button", el, factions[r].name);
+        nameButton.className = "faction-name-button";
+        nameButton.style.color = el.style.color;
+        nameButton.style.background = el.style.background;
+        nameButton.onclick = function(){
+            let namRes = handleNamePick(names, factions[r].name);
+            nameButton.innerHTML = namRes[0];
+            factions[r].name = namRes[0];
+            names = namRes[1];
+        };
+
+        let pickerLabel = addElement("pickLabel", "label", el, "Color: ");
+        pickerLabel.labelFor = "picker"+r;
+        let cPickerInp = addElement("picker"+r, "input", el);
+        cPickerInp.type = "color";
+        cPickerInp.value = colors[0];
+        cPickerInp.onchange = function(){updateFactionColor(r, cPickerInp.value); initFactionListings();};
+        cPickerInp.className = "faction-name-button";
+
         el.style.width = "25%";
+
+        // let rInp = addElement("rInp"+r, "input", rDiv);
+        // rInp.value = colors[2][0];
+        // rInp.onchange = function(){validateElementMinMax(rInp); colors[2][0] = rInp.value; updateFactionColor(r, colors); initFactionListings();};
+        // rInp.size = inpSize;
+        // rInp.min = 0;
+        // rInp.max = 255;
     }
 }
 
@@ -105,19 +106,28 @@ function initFactions(){
     let count = factionCountinp.value;
     for(let r = 0; r < count; r++){
         if(!factions[r]){
+            let namRes = handleNamePick(names);
             factions[r] = {};
-            factions[r].name = "Faction"+r;
-            factions[r].colors = genRandomColor(true);
+            factions[r].name = namRes[0];
+            factions[r].colors = genRandomColorHex(true);
+            names = namRes[1];
         }
     }
 }
 
-function updateFactionColor(id, colors){
-    let newCols = ["rgb("+ colors[2][0]+ ","+colors[2][1]+","+colors[2][2]+")",
-    calcInverseColor(colors[2][0],colors[2][1],colors[2][2]),
-    colors[2]
-    ];
-    factions[id].colors = newCols;
+function handleNamePick(nams, currentName){
+    let pick = Math.floor(Math.random()*nams.length);
+    let pickedName = nams[pick];
+    nams = removeItem(nams, pickedName);
+    if(currentName){
+        nams.push(currentName);
+    }
+    return [pickedName, nams];
+}
+
+function updateFactionColor(id, color){
+    factions[id].colors[0] = color;
+    factions[id].colors[1] = calcInverseColorHex(color);
 }
 
 function updateMap(){

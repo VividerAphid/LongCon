@@ -1,22 +1,22 @@
+<!DOCTYPE html>
 <html>
   <head>
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
     <title>Longcon Online</title>
   </head>
-  <script src="test.js"></script>
+
+  <link rel="stylesheet" href="main.css">
+
+  <!-- <script src="mapkit/utils.js"></script> -->
+  <script src="artist.js"></script>
+  <script src="ui.js"></script>
+  <script src="clientClasses.js"></script>
+  <!-- <script src="client.js"></script> -->
   <script src="/socket.io/socket.io.js"></script>
+  
   <body>
-    Test
-    <script>
-        const socket = io();
-        function increment(){
-            socket.emit('Increment');
-        }
-        socket.on('incValChange', (incVal) => {
-            document.getElementById("incValue").innerHTML = incVal;
-        });
-    </script>
-    <button id="incButton" onclick="increment()">Increment</button>
-    <div id="incValue">0</div>
+    <p id="userNameP">Username: player</p>
+    <canvas id="mapCanvas" width=3000 height=3000 class="gameCanvas" onclick="checkClickHit()"></canvas>
+    <script src="client.js"></script>
   </body>
 </html>

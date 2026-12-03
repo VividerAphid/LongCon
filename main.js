@@ -56,16 +56,13 @@ function loadTestFactions(count){
 
 function loadFactions(facs){
     let factions = [];
-    let names = nouns.slice();
     let charSet = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v',
         'w', 'x', 'y', 'z', '1', '2', '3', '4', '5', '6', '7', '8', '9', '0'];
     for(let r = 0; r < facs.length; r++){
         let charPicks = [Math.floor(Math.random()*charSet.length), Math.floor(Math.random()*charSet.length), Math.floor(Math.random()*charSet.length)];
         let chars = charSet[charPicks[0]] + charSet[charPicks[1]] + charSet[charPicks[2]];
         let colors = facs[r].colors;
-        let namePick = Math.floor(Math.random()*names.length);
-        factions.push(new faction(r+1, names[namePick], {color: colors[0], chars: chars, inverse: colors[1]}, map));
-        names = removeAtIndex(names, namePick);
+        factions.push(new faction(r+1,facs[r].name, {color: colors[0], chars: chars, inverse: colors[1]}, map));
         factions[r].players = [];
     }
     return factions;
